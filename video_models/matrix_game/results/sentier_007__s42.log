@@ -1,0 +1,86 @@
+The config attributes {'is_action_model': True} were passed to WanModel, but are not expected and will be ignored. Please verify your config.json configuration file.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797760817.956241    3521 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797760818.001185    3521 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797760821.407767    3521 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+
+[Rank 0] Running in SERIAL mode (Diffusion and VAE interleaved)
+
+🚀 Flash Attention Configuration:
+  Requested: Default (3)
+  Actual:    None (SDPA)
+ Iteration 1/10
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+ 33%|███▎      | 1/3 [00:06<00:13,  6.72s/it]
+ 67%|██████▋   | 2/3 [00:13<00:06,  6.71s/it]
+100%|██████████| 3/3 [00:20<00:00,  6.72s/it]
+100%|██████████| 3/3 [00:20<00:00,  6.72s/it]
+ Iteration 2/10
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+ 33%|███▎      | 1/3 [00:07<00:15,  7.66s/it]
+ 67%|██████▋   | 2/3 [00:15<00:07,  7.66s/it]
+100%|██████████| 3/3 [00:22<00:00,  7.66s/it]
+100%|██████████| 3/3 [00:22<00:00,  7.66s/it]
+ Iteration 3/10
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+ 33%|███▎      | 1/3 [00:07<00:15,  7.66s/it]
+ 67%|██████▋   | 2/3 [00:15<00:07,  7.66s/it]
+100%|██████████| 3/3 [00:22<00:00,  7.67s/it]
+100%|██████████| 3/3 [00:22<00:00,  7.67s/it]
+ Iteration 4/10
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+ 33%|███▎      | 1/3 [00:07<00:15,  7.66s/it]
+ 67%|██████▋   | 2/3 [00:15<00:07,  7.67s/it]
+100%|██████████| 3/3 [00:22<00:00,  7.67s/it]
+100%|██████████| 3/3 [00:22<00:00,  7.67s/it]
+ Iteration 5/10
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+ 33%|███▎      | 1/3 [00:07<00:15,  7.67s/it]
+ 67%|██████▋   | 2/3 [00:15<00:07,  7.67s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.67s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.67s/it]
+ Iteration 6/10
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+ 33%|███▎      | 1/3 [00:07<00:15,  7.68s/it]
+ 67%|██████▋   | 2/3 [00:15<00:07,  7.68s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.68s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.68s/it]
+ Iteration 7/10
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+ 33%|███▎      | 1/3 [00:07<00:15,  7.67s/it]
+ 67%|██████▋   | 2/3 [00:15<00:07,  7.67s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.67s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.67s/it]
+ Iteration 8/10
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+ 33%|███▎      | 1/3 [00:07<00:15,  7.67s/it]
+ 67%|██████▋   | 2/3 [00:15<00:07,  7.68s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.68s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.68s/it]
+ Iteration 9/10
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+ 33%|███▎      | 1/3 [00:07<00:15,  7.68s/it]
+ 67%|██████▋   | 2/3 [00:15<00:07,  7.67s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.68s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.68s/it]
+ Iteration 10/10
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+ 33%|███▎      | 1/3 [00:07<00:15,  7.67s/it]
+ 67%|██████▋   | 2/3 [00:15<00:07,  7.67s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.68s/it]
+100%|██████████| 3/3 [00:23<00:00,  7.67s/it]
+[vost#0:0/libx264 @ 0x5702f910d5c0] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.
+E12 enregistré : /content/e12_cache/sentier_007__s42.mp4 417 images
+Saved concatenated video with 10 segments

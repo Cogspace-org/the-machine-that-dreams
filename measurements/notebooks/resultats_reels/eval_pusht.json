@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "success_rate": 90.0,
+    "episode_successes": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "seeds": null
+  },
+  "num_eval": 10,
+  "num_samples": 100,
+  "n_steps": 15,
+  "device": "cpu",
+  "time_s": 159.61830925941467,
+  "time_per_ep_s": 15.961830925941467
+}

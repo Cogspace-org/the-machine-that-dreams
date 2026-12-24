@@ -1,0 +1,11 @@
+{
+ "generatedBy": "scripts/export_ch00.py",
+ "notebook": "notebooks/00_world_models_and_jepa.ipynb",
+ "sha256": {
+  "notebook": "8f061be2e237ccac0fe7ac3f3114fa01cec8e43efa1a6501876f0ae81c9c1ef0",
+  "eval_pusht.json": "c0f3be0f74ed676ce2dad2af1950dfe8dd563b2df441af30855c6faaa437b096",
+  "eval_tworoom.json": "549fb7160bbb4065204a25f2e0e76d253f1b07d869edd3818e0621670e607ebd",
+  "SOURCE.md": "5e56052c2bdf87adeb1d3093948a920ab173d8f24727593cab24e5f40e60bee2"
+ },
+ "checksPassed": 45
+}

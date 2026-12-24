@@ -1,0 +1,3916 @@
+1
+00:00:02,900 --> 00:00:07,880
+A robot pushes a glass across the table,
+a bit too close to the edge.
+
+2
+00:00:09,360 --> 00:00:11,480
+The glass starts to tip.
+
+3
+00:00:12,030 --> 00:00:14,085
+And you already know how this ends.
+
+4
+00:00:14,510 --> 00:00:17,990
+Nobody ever taught you the
+equations of a falling glass.
+
+5
+00:00:18,070 --> 00:00:20,210
+You've just seen a lot of glasses.
+
+6
+00:00:20,750 --> 00:00:24,950
+Now, on the same table,
+a ball rolls behind a panel.
+
+7
+00:00:25,030 --> 00:00:27,570
+For a second, you can't see it anymore.
+
+8
+00:00:27,610 --> 00:00:32,110
+But you still know roughly when it's
+going to come out, and roughly where.
+
+9
+00:00:32,760 --> 00:00:34,970
+And then there's this robot arm.
+
+10
+00:00:35,180 --> 00:00:39,155
+It's about to pick up a carton,
+and it thinks the carton is full.
+
+11
+00:00:40,300 --> 00:00:41,460
+It's empty.
+
+12
+00:00:41,700 --> 00:00:43,300
+So the arm flies up,
+
+13
+00:00:43,340 --> 00:00:48,490
+because it had already decided how hard to
+pull, before it even touched the carton.
+
+14
+00:00:49,450 --> 00:00:50,595
+What things do.
+
+15
+00:00:50,970 --> 00:00:55,800
+What things do when you can't see
+them. And what you do yourself.
+
+16
+00:00:55,840 --> 00:00:59,335
+You can predict all of that
+without calculating anything.
+
+17
+00:00:59,800 --> 00:01:03,695
+It's as if there were a copy of
+the world running in your head,
+
+18
+00:01:04,040 --> 00:01:06,160
+slightly ahead of the real one.
+
+19
+00:01:06,360 --> 00:01:09,510
+Now let's show the same
+scenes to a machine.
+
+20
+00:01:09,793 --> 00:01:12,113
+Nobody taught this one any physics.
+
+21
+00:01:12,153 --> 00:01:17,008
+It watched an enormous amount of video,
+and learned to predict what comes next.
+
+22
+00:01:18,113 --> 00:01:22,490
+We give it the first few frames,
+and a short description of the scene.
+
+23
+00:01:22,622 --> 00:01:24,342
+Here is the ball again.
+
+24
+00:01:24,962 --> 00:01:27,817
+And here is what the machine
+thinks happens next.
+
+25
+00:01:28,682 --> 00:01:32,162
+It comes out. On time,
+and in the right place.
+
+26
+00:01:32,222 --> 00:01:35,494
+We ran it four times.
+Four times out of four.
+
+27
+00:01:35,960 --> 00:01:37,433
+Now the glass.
+
+28
+00:01:37,773 --> 00:01:42,568
+It tips over, and ends up lying
+on its side, right on the edge.
+
+29
+00:01:43,073 --> 00:01:48,008
+And there it stays. Nothing falls.
+Not the glass, not the milk.
+
+30
+00:01:48,100 --> 00:01:52,080
+So the glass, which looked like
+the easy one, it got wrong.
+
+31
+00:01:52,120 --> 00:01:53,400
+Both times.
+
+32
+00:01:54,223 --> 00:01:56,853
+So it carries a model of the world too.
+
+33
+00:01:57,383 --> 00:02:00,740
+Partly. And nobody wrote
+that one in either.
+
+34
+00:02:01,399 --> 00:02:03,454
+Which is the question of this film.
+
+35
+00:02:03,899 --> 00:02:07,734
+Can you understand the world
+just by learning to predict it?
+
+36
+00:02:11,592 --> 00:02:17,012
+By the end of this film, we will watch a
+rat dream the route it ran that afternoon.
+
+37
+00:02:17,052 --> 00:02:20,872
+We will watch a machine raised
+entirely inside its own dream,
+
+38
+00:02:20,912 --> 00:02:23,507
+and then dropped into the real game.
+
+39
+00:02:23,792 --> 00:02:26,732
+We will open a world that a
+machine built for itself,
+
+40
+00:02:26,772 --> 00:02:29,547
+and read what it decided to keep.
+
+41
+00:02:30,292 --> 00:02:35,442
+And we will find the one thing that every
+single one of these machines is missing.
+
+42
+00:02:35,972 --> 00:02:39,232
+But that question was first written
+down in nineteen forty-three,
+
+43
+00:02:39,272 --> 00:02:42,998
+by somebody who did not
+live to see any of it.
+
+44
+00:02:55,099 --> 00:02:58,579
+In nineteen forty-three,
+a psychologist in Cambridge,
+
+45
+00:02:58,619 --> 00:03:03,419
+Kenneth Craik, published a small book
+called The Nature of Explanation.
+
+46
+00:03:03,459 --> 00:03:07,979
+Two years later he died in a
+road accident, at thirty-one.
+
+47
+00:03:08,019 --> 00:03:10,614
+In that book there is one sentence.
+
+48
+00:03:10,739 --> 00:03:13,624
+It is the ancestor of
+everything in this film.
+
+49
+00:03:14,530 --> 00:03:18,935
+"If the organism carries a
+small-scale model of external reality
+
+50
+00:03:19,650 --> 00:03:23,545
+and of its own possible
+actions within its head,
+
+51
+00:03:23,670 --> 00:03:26,985
+it is able to try out
+various alternatives,
+
+52
+00:03:27,130 --> 00:03:32,895
+conclude which is the best of them,
+react to future situations before they arise."
+
+53
+00:03:33,200 --> 00:03:38,140
+Let's take that sentence slowly.
+He says a small-scale model.
+
+54
+00:03:38,180 --> 00:03:43,350
+So it's not a copy of the world,
+it's something smaller that works the same way.
+
+55
+00:03:44,020 --> 00:03:47,890
+He says it covers the organism's
+own possible actions.
+
+56
+00:03:48,140 --> 00:03:50,940
+So the model isn't only
+about the world out there,
+
+57
+00:03:50,980 --> 00:03:53,925
+it's also about what you can do to it.
+
+58
+00:03:54,040 --> 00:03:59,280
+And he says before they arise, because the
+whole point is to deal with the future.
+
+59
+00:03:59,760 --> 00:04:03,071
+Craik had a picture for this,
+and it was not a brain.
+
+60
+00:04:03,111 --> 00:04:04,726
+It was a shipyard.
+
+61
+00:04:04,871 --> 00:04:08,911
+You do not build an ocean liner
+and wait to see whether it sinks.
+
+62
+00:04:09,011 --> 00:04:13,751
+In his words: the Queen Mary is designed
+with the aid of a model in a tank,
+
+63
+00:04:13,791 --> 00:04:17,751
+because of the greater cheapness
+and convenience of the latter.
+
+64
+00:04:17,791 --> 00:04:21,872
+A model earns its place because
+it is cheaper than reality.
+
+65
+00:04:22,478 --> 00:04:27,738
+So: a small thing, inside you,
+that runs the world forward cheaply,
+
+66
+00:04:27,778 --> 00:04:32,178
+so that you can be wrong in your head
+instead of being wrong in the world.
+
+67
+00:04:32,240 --> 00:04:33,615
+That's the idea.
+
+68
+00:04:33,660 --> 00:04:37,205
+So, can a machine build
+one of those by itself?
+
+69
+00:04:37,920 --> 00:04:40,520
+And if it can, what's inside it?
+
+70
+00:04:40,870 --> 00:04:44,450
+Before we get to machines,
+there's an experiment worth looking at,
+
+71
+00:04:44,490 --> 00:04:47,770
+because what Craik wrote
+was only a hypothesis,
+
+72
+00:04:47,810 --> 00:04:50,665
+and you can test part of it on yourself.
+
+73
+00:04:50,914 --> 00:04:52,124
+Try this, now.
+
+74
+00:04:52,514 --> 00:04:54,649
+Tickle the palm of your own hand.
+
+75
+00:04:55,894 --> 00:04:59,844
+Now picture somebody else doing
+exactly the same thing to you.
+
+76
+00:04:59,894 --> 00:05:03,194
+It is not the same. It is not even close.
+
+77
+00:05:04,034 --> 00:05:09,609
+Nothing about your skin has changed.
+Same pressure, same speed, same hand.
+
+78
+00:05:10,127 --> 00:05:11,827
+In the late nineteen nineties,
+
+79
+00:05:11,867 --> 00:05:15,762
+three researchers in London
+built a machine to measure that.
+
+80
+00:05:16,007 --> 00:05:19,042
+A robot arm brushed the
+palm of the right hand.
+
+81
+00:05:19,407 --> 00:05:23,542
+In one condition, you drove the arm
+yourself, with your other hand.
+
+82
+00:05:23,627 --> 00:05:26,817
+In the other condition,
+the robot moved on its own.
+
+83
+00:05:27,087 --> 00:05:29,847
+On the skin, the two were identical.
+
+84
+00:05:30,007 --> 00:05:34,935
+People rated the touch they had produced
+themselves as clearly less ticklish.
+
+85
+00:05:35,242 --> 00:05:39,542
+Here is the explanation, and it
+is Craik's sentence in miniature.
+
+86
+00:05:40,162 --> 00:05:44,702
+When your brain sends a command to your
+hand, it keeps a copy of that command.
+
+87
+00:05:44,742 --> 00:05:48,462
+From the copy, it predicts what
+the hand is about to feel.
+
+88
+00:05:48,502 --> 00:05:52,712
+And then it subtracts that prediction
+from what actually arrives.
+
+89
+00:05:53,122 --> 00:05:55,922
+So what reaches you is not the touch.
+
+90
+00:05:55,962 --> 00:05:59,078
+It is the part of the touch
+that was not predicted.
+
+91
+00:05:59,849 --> 00:06:01,744
+And then the elegant part.
+
+92
+00:06:02,149 --> 00:06:03,849
+In the same experiment,
+
+93
+00:06:03,889 --> 00:06:06,809
+they slipped a small delay
+between the movement of your hand
+
+94
+00:06:06,849 --> 00:06:10,874
+and the touch on your palm.
+A fifth of a second.
+
+95
+00:06:11,189 --> 00:06:13,224
+The tickle comes back.
+
+96
+00:06:13,509 --> 00:06:18,789
+And of the sixteen people they tested,
+fourteen never noticed the delay.
+
+97
+00:06:18,989 --> 00:06:20,749
+Think about what that means.
+
+98
+00:06:20,949 --> 00:06:23,869
+It is not that your brain
+ignores your own hand.
+
+99
+00:06:23,909 --> 00:06:29,074
+It is that your brain had the right answer,
+at the right time, and cancelled it.
+
+100
+00:06:29,349 --> 00:06:32,612
+Change the timing, and the
+prediction no longer lines up.
+
+101
+00:06:32,921 --> 00:06:34,661
+That is a world model.
+
+102
+00:06:34,701 --> 00:06:39,771
+A small one, about your own arm,
+running very slightly ahead of reality.
+
+103
+00:06:39,901 --> 00:06:41,801
+You have had it all your life.
+
+104
+00:06:41,841 --> 00:06:46,256
+You never notice it until
+you try to tickle yourself.
+
+105
+00:06:46,361 --> 00:06:47,986
+Now let us build one.
+
+106
+00:06:48,137 --> 00:06:50,557
+If you have seen the first
+film in this series,
+
+107
+00:06:50,597 --> 00:06:54,067
+you have already met this trick,
+in a different costume.
+
+108
+00:06:54,107 --> 00:06:57,657
+A language model is trained
+to predict the next word.
+
+109
+00:06:57,697 --> 00:06:59,807
+That is the whole of its job.
+
+110
+00:07:00,697 --> 00:07:05,229
+Now take the same trick, and point
+it at a world instead of at a text.
+
+111
+00:07:05,470 --> 00:07:06,730
+Here's a tiny world.
+
+112
+00:07:06,770 --> 00:07:12,750
+It's sixteen pixels across, with a bright
+square somewhere in it, and four buttons.
+
+113
+00:07:12,790 --> 00:07:14,355
+That's all there is.
+
+114
+00:07:14,753 --> 00:07:19,178
+We give the machine one thing for free.
+It can see where the square is.
+
+115
+00:07:19,273 --> 00:07:22,818
+What it has no idea about
+is what the buttons do.
+
+116
+00:07:23,220 --> 00:07:26,845
+So it keeps a table,
+with one row for each button.
+
+117
+00:07:27,020 --> 00:07:31,980
+Each row is a guess about how far the
+square will move if you press that button.
+
+118
+00:07:32,020 --> 00:07:37,890
+The table starts at zero, so every row
+says the same thing: nothing will happen.
+
+119
+00:07:38,250 --> 00:07:40,130
+Then it goes round in a loop.
+
+120
+00:07:40,170 --> 00:07:43,050
+It presses a button,
+predicts where the square will be,
+
+121
+00:07:43,090 --> 00:07:48,480
+looks at where it actually is, and moves
+its guess halfway towards what happened.
+
+122
+00:07:49,913 --> 00:07:52,853
+Watch the first three
+presses of one button.
+
+123
+00:07:52,893 --> 00:07:55,973
+The first prediction is
+wrong by a whole pixel.
+
+124
+00:07:56,213 --> 00:08:00,473
+The second, by half a pixel.
+The third, by a quarter.
+
+125
+00:08:00,513 --> 00:08:05,224
+That is all the learning there
+is here. Be wrong, and halve it.
+
+126
+00:08:05,876 --> 00:08:09,776
+After a handful of presses,
+the table is almost right.
+
+127
+00:08:09,816 --> 00:08:14,646
+One button means plus one across.
+Another means minus one.
+
+128
+00:08:14,756 --> 00:08:17,736
+The other two, the same thing, vertically.
+
+129
+00:08:17,776 --> 00:08:19,216
+Nobody wrote that in.
+
+130
+00:08:19,256 --> 00:08:23,496
+There is no line anywhere in this
+program that says which button is which.
+
+131
+00:08:23,536 --> 00:08:26,696
+The world said it,
+by being predicted badly.
+
+132
+00:08:26,929 --> 00:08:29,469
+And now that table is worth something.
+
+133
+00:08:29,509 --> 00:08:32,469
+We give the machine three
+targets, one at a time.
+
+134
+00:08:32,509 --> 00:08:37,049
+At every step it asks its
+own table a single question:
+
+135
+00:08:37,089 --> 00:08:40,854
+of these four buttons,
+which one brings the square closer?
+
+136
+00:08:41,969 --> 00:08:45,349
+It reaches all three. Thirty-six steps.
+
+137
+00:08:45,389 --> 00:08:48,904
+The best possible route
+would have been thirty-four.
+
+138
+00:08:49,120 --> 00:08:53,939
+Those two extra steps are not noise,
+and they are worth a sentence.
+
+139
+00:08:54,324 --> 00:08:57,784
+At step eleven, it pressed a button
+it had never pressed before,
+
+140
+00:08:57,824 --> 00:08:59,574
+and went the wrong way.
+
+141
+00:09:00,204 --> 00:09:04,059
+It spent two steps finding
+out what that button does.
+
+142
+00:09:04,580 --> 00:09:06,135
+Now take the table away.
+
+143
+00:09:06,460 --> 00:09:12,485
+Same world, same three targets, same budget
+of steps, and buttons pressed at random.
+
+144
+00:09:12,560 --> 00:09:15,660
+It does not reach a
+single one of the three.
+
+145
+00:09:15,780 --> 00:09:19,670
+Two wasted steps,
+against never arriving at all.
+
+146
+00:09:19,880 --> 00:09:24,418
+That is what a world model is worth,
+in the smallest world we could build.
+
+147
+00:09:25,560 --> 00:09:28,185
+Now let's make the world slightly bigger.
+
+148
+00:09:28,320 --> 00:09:32,655
+There are two rooms, with a wall
+between them, and a gap in the wall.
+
+149
+00:09:32,800 --> 00:09:36,020
+And this time, we do not hand
+the machine the position.
+
+150
+00:09:36,060 --> 00:09:40,810
+It only gets the images,
+and one job: predict the next one.
+
+151
+00:09:40,960 --> 00:09:44,415
+How it describes what it
+sees is its own business.
+
+152
+00:09:45,520 --> 00:09:47,810
+That is the whole of the next act.
+
+153
+00:09:48,000 --> 00:09:52,983
+Two hundred runs through this world.
+At the tenth image, we cheat.
+
+154
+00:09:53,043 --> 00:09:54,843
+We break one of the rules of the world,
+
+155
+00:09:54,883 --> 00:09:59,960
+and we watch the gap between what the
+model predicted and what actually arrived.
+
+156
+00:10:00,596 --> 00:10:03,606
+Normally, that gap is almost nothing.
+
+157
+00:10:04,356 --> 00:10:06,276
+Now teleport the point.
+
+158
+00:10:06,316 --> 00:10:08,416
+One pixel away from where
+it should have been,
+
+159
+00:10:08,456 --> 00:10:12,276
+and the error jumps to fourteen
+times its normal level.
+
+160
+00:10:12,316 --> 00:10:13,516
+Three pixels,
+
+161
+00:10:13,556 --> 00:10:18,016
+which is further than this point can
+travel in one step: a hundred times.
+
+162
+00:10:18,996 --> 00:10:22,071
+Eight pixels:
+three hundred and forty-seven.
+
+163
+00:10:22,280 --> 00:10:23,572
+And then it stops.
+
+164
+00:10:23,612 --> 00:10:28,112
+Twelve pixels does not
+surprise it more than eight.
+
+165
+00:10:28,152 --> 00:10:32,012
+Past a certain point,
+impossible is simply impossible,
+
+166
+00:10:32,052 --> 00:10:35,808
+and this model has no way of
+telling you how impossible.
+
+167
+00:10:36,344 --> 00:10:40,184
+And there is nothing in this model
+that was built to detect anything.
+
+168
+00:10:40,224 --> 00:10:45,204
+No alarm, no threshold, no line of
+code that says that cannot happen.
+
+169
+00:10:45,244 --> 00:10:49,369
+The surprise is just the
+prediction being wrong, loudly.
+
+170
+00:10:49,804 --> 00:10:51,524
+You have the same thing.
+
+171
+00:10:51,564 --> 00:10:56,309
+It is why a hand on your shoulder makes
+you jump, and your own hand does not.
+
+172
+00:10:57,160 --> 00:10:59,920
+But be careful about what that is worth.
+
+173
+00:10:59,980 --> 00:11:02,800
+The error tells the model
+that something was wrong.
+
+174
+00:11:02,840 --> 00:11:04,835
+It does not tell it what.
+
+175
+00:11:04,920 --> 00:11:09,400
+Not which rule broke, not where,
+not whether it will break again.
+
+176
+00:11:10,080 --> 00:11:13,060
+A flinch is not a diagnosis.
+
+177
+00:11:13,660 --> 00:11:14,800
+Hold on to that one.
+
+178
+00:11:14,840 --> 00:11:17,286
+It comes back in the last
+minutes of this film.
+
+179
+00:11:18,412 --> 00:11:20,182
+Because here is where we are.
+
+180
+00:11:20,232 --> 00:11:23,997
+A machine can learn a world well
+enough to be shocked by it.
+
+181
+00:11:24,052 --> 00:11:26,562
+So what does it actually contain?
+
+182
+00:11:26,812 --> 00:11:29,937
+What does a machine keep,
+when it learns a world?
+
+183
+00:11:35,730 --> 00:11:39,405
+Before we open that machine up,
+we need to talk about rats.
+
+184
+00:11:40,040 --> 00:11:41,350
+In nineteen forty-eight,
+
+185
+00:11:41,520 --> 00:11:46,040
+an American psychologist called Edward
+Tolman published a paper with a title
+
+186
+00:11:46,080 --> 00:11:52,290
+that was, at the time, close to an insult:
+Cognitive maps in rats and men.
+
+187
+00:11:52,880 --> 00:11:56,765
+The orthodoxy he was arguing
+with was simple and strong.
+
+188
+00:11:57,080 --> 00:12:01,120
+A rat learns a maze because the turns
+that led to food were rewarded,
+
+189
+00:12:01,160 --> 00:12:06,420
+and rewarded turns get stronger.
+Stimulus, response, reward.
+
+190
+00:12:06,460 --> 00:12:09,740
+Nothing in the middle.
+Nothing you would call knowledge.
+
+191
+00:12:10,430 --> 00:12:13,520
+Tolman's first piece of
+evidence was not his own.
+
+192
+00:12:13,570 --> 00:12:18,050
+It was an experiment by Hugh Blodgett,
+from nineteen twenty-nine.
+
+193
+00:12:18,090 --> 00:12:20,785
+Three groups of rats ran the same maze.
+
+194
+00:12:20,970 --> 00:12:24,730
+One group found food at the end,
+every day, as usual.
+
+195
+00:12:24,930 --> 00:12:29,720
+The other two found nothing,
+one group for two days, the other for six.
+
+196
+00:12:29,950 --> 00:12:34,030
+They were simply picked up,
+and fed in their cages two hours later.
+
+197
+00:12:34,290 --> 00:12:38,900
+Those rats wandered the maze
+for days, for no reward at all.
+
+198
+00:12:39,090 --> 00:12:41,370
+Their error curves barely moved.
+
+199
+00:12:42,090 --> 00:12:45,433
+And then, on day seven, the food appeared.
+
+200
+00:12:45,965 --> 00:12:50,660
+In Tolman's words: their error
+curves did drop astoundingly.
+
+201
+00:12:50,785 --> 00:12:54,545
+Overnight, the unrewarded rats
+were nearly as good as the rats
+
+202
+00:12:54,585 --> 00:12:56,935
+that had been paid from the first day.
+
+203
+00:12:57,345 --> 00:12:59,360
+They had learned the maze.
+
+204
+00:12:59,445 --> 00:13:01,897
+They had simply had no reason to show it.
+
+205
+00:13:02,520 --> 00:13:07,877
+But the cleanest version of the idea is in
+the same paper, and it is almost absurd.
+
+206
+00:13:08,412 --> 00:13:10,227
+A Y shaped maze.
+
+207
+00:13:10,712 --> 00:13:13,412
+Water in one arm, food in the other.
+
+208
+00:13:13,452 --> 00:13:17,992
+And during the whole of training,
+the rats are neither hungry nor thirsty.
+
+209
+00:13:18,032 --> 00:13:20,832
+They have no reason to
+care about either arm.
+
+210
+00:13:20,872 --> 00:13:22,457
+They just walk around.
+
+211
+00:13:22,732 --> 00:13:26,697
+Later, the same rats are made
+hungry, and put back in.
+
+212
+00:13:26,932 --> 00:13:29,287
+They go straight to the food side.
+
+213
+00:13:31,128 --> 00:13:34,853
+Nothing was reinforced,
+because nothing was wanted.
+
+214
+00:13:35,028 --> 00:13:39,243
+And yet the knowledge was there,
+waiting for a reason to be used.
+
+215
+00:13:39,668 --> 00:13:42,588
+Tolman's own words for what
+the rat had built are careful,
+
+216
+00:13:42,628 --> 00:13:48,298
+and worth keeping: a tentative,
+cognitive-like map of the environment.
+
+217
+00:13:48,788 --> 00:13:50,878
+Not a habit. A map.
+
+218
+00:13:51,160 --> 00:13:56,074
+Twenty-three years later, in London,
+two researchers found that map.
+
+219
+00:13:56,114 --> 00:13:58,069
+They were looking for memories.
+
+220
+00:13:58,254 --> 00:14:02,674
+John O'Keefe and Jonathan Dostrovsky
+lowered fine electrodes into the
+
+221
+00:14:02,714 --> 00:14:07,429
+hippocampus of rats, and let the
+animals walk around a small platform.
+
+222
+00:14:07,474 --> 00:14:11,008
+They listened to single
+cells, one at a time.
+
+223
+00:14:11,420 --> 00:14:14,905
+Most of what they found had
+nothing to do with places.
+
+224
+00:14:15,340 --> 00:14:19,490
+But here and there, they found a
+cell that did something strange.
+
+225
+00:14:19,700 --> 00:14:23,360
+It fired when the rat was in one
+particular part of the platform,
+
+226
+00:14:23,400 --> 00:14:25,875
+and went quiet everywhere else.
+
+227
+00:14:26,280 --> 00:14:28,965
+Move the rat, and the cell went silent.
+
+228
+00:14:29,220 --> 00:14:31,940
+Bring it back, and the cell started again.
+
+229
+00:14:32,280 --> 00:14:34,720
+Today, from a few dozen of these cells,
+
+230
+00:14:34,760 --> 00:14:37,698
+you can read off where
+an animal is standing.
+
+231
+00:14:38,306 --> 00:14:40,726
+So the map is not a figure of speech.
+
+232
+00:14:40,766 --> 00:14:44,891
+It has a place in the brain,
+and cells that answer for places.
+
+233
+00:14:45,686 --> 00:14:48,766
+Now. We have a machine
+that learned a world.
+
+234
+00:14:48,846 --> 00:14:50,652
+Does it have anything like that?
+
+235
+00:14:51,802 --> 00:14:55,637
+Back to the two rooms, the wall,
+and the gap in the wall.
+
+236
+00:14:55,802 --> 00:14:57,982
+Remember what this model
+was trained to do,
+
+237
+00:14:58,022 --> 00:15:02,322
+and it was only ever one thing:
+predict the next image.
+
+238
+00:15:02,542 --> 00:15:05,053
+Nobody ever told it that there is a wall.
+
+239
+00:15:05,307 --> 00:15:07,222
+So we set a trap.
+
+240
+00:15:07,307 --> 00:15:11,707
+We bring the point up to the wall,
+and then we make one of three things happen.
+
+241
+00:15:11,747 --> 00:15:13,067
+It stops.
+
+242
+00:15:13,147 --> 00:15:16,287
+Or it carries on, straight into the wall.
+
+243
+00:15:16,327 --> 00:15:19,942
+Or it teleports six pixels,
+to the other side.
+
+244
+00:15:20,167 --> 00:15:24,292
+And we run exactly the same
+three endings in three places:
+
+245
+00:15:24,587 --> 00:15:28,758
+against the wall, at the edge of the doorway,
+and in the middle of the doorway.
+
+246
+00:15:29,736 --> 00:15:33,021
+Against the wall,
+stopping surprises it a little.
+
+247
+00:15:33,076 --> 00:15:36,811
+Walking into the wall surprises
+it about ten times more.
+
+248
+00:15:37,056 --> 00:15:40,011
+In the doorway, it is the exact opposite.
+
+249
+00:15:40,236 --> 00:15:42,531
+Walking through is unremarkable.
+
+250
+00:15:43,476 --> 00:15:46,684
+Stopping surprises it
+about eighteen times more.
+
+251
+00:15:47,633 --> 00:15:51,303
+Read that again, because it is
+the whole point of this act.
+
+252
+00:15:51,473 --> 00:15:54,833
+This model is not surprised
+by walls in general.
+
+253
+00:15:54,873 --> 00:16:00,288
+At the wall, it expects a stop.
+In the gap, it expects a crossing.
+
+254
+00:16:00,873 --> 00:16:03,238
+It knows where the hole is.
+
+255
+00:16:05,525 --> 00:16:10,190
+One honest detail, and it sharpens
+the claim rather than weakening it.
+
+256
+00:16:10,605 --> 00:16:13,210
+The teleport through the wall shocks it.
+
+257
+00:16:13,325 --> 00:16:17,860
+But the same teleport through the open
+doorway shocks it almost as much.
+
+258
+00:16:17,945 --> 00:16:19,025
+Of course it does.
+
+259
+00:16:19,065 --> 00:16:23,940
+A point that moves six pixels in one
+step is impossible on either side.
+
+260
+00:16:24,485 --> 00:16:26,745
+It is not shocked by walls.
+
+261
+00:16:26,805 --> 00:16:30,425
+It is shocked by whatever its
+own prediction did not allow.
+
+262
+00:16:30,585 --> 00:16:34,900
+And what its prediction allows,
+here, has the shape of this room.
+
+263
+00:16:34,985 --> 00:16:38,785
+So there is something in there
+with the shape of the world.
+
+264
+00:16:39,245 --> 00:16:40,554
+Let us look at it.
+
+265
+00:16:41,420 --> 00:16:44,135
+Here's what this model
+turns an image into.
+
+266
+00:16:45,120 --> 00:16:46,350
+Eight numbers.
+
+267
+00:16:46,580 --> 00:16:49,840
+It's not a smaller picture,
+and it's not a sketch.
+
+268
+00:16:49,880 --> 00:16:54,175
+It's just eight numbers, and the
+next image is predicted from them.
+
+269
+00:16:54,284 --> 00:16:57,444
+You cannot look at eight
+numbers and see a room.
+
+270
+00:16:57,484 --> 00:17:01,579
+So we do what researchers do
+with a model they cannot read.
+
+271
+00:17:01,704 --> 00:17:02,784
+We probe.
+
+272
+00:17:03,204 --> 00:17:08,329
+A probe is a small read-out, trained on
+top of the model, with the model frozen.
+
+273
+00:17:08,604 --> 00:17:12,694
+You ask it to recover something about
+the world from those eight numbers.
+
+274
+00:17:12,924 --> 00:17:15,444
+Where is the point? Which room is it in?
+
+275
+00:17:15,484 --> 00:17:18,684
+Is it in the doorway?
+How bright is the scene?
+
+276
+00:17:18,724 --> 00:17:22,544
+If the read-out succeeds,
+the information was in there.
+
+277
+00:17:23,780 --> 00:17:28,625
+And before any of that, the discipline,
+which matters more than the result.
+
+278
+00:17:29,240 --> 00:17:31,840
+Run the same probe on the raw pixels.
+
+279
+00:17:31,880 --> 00:17:36,050
+All five hundred and seventy-six
+of them, with no model at all.
+
+280
+00:17:36,700 --> 00:17:42,060
+The pixels win every single one.
+The position, almost perfectly.
+
+281
+00:17:42,140 --> 00:17:46,740
+Which room, the doorway,
+the brightness: essentially perfectly.
+
+282
+00:17:46,980 --> 00:17:48,260
+Of course they do.
+
+283
+00:17:48,300 --> 00:17:51,340
+The point is a bright spot
+on a fixed background,
+
+284
+00:17:51,380 --> 00:17:55,260
+and a weighted sum of pixels
+is a perfectly good spotlight.
+
+285
+00:17:55,640 --> 00:17:56,985
+So write this down,
+
+286
+00:17:57,025 --> 00:18:00,865
+because it is the rule that makes
+the rest of this film trustworthy.
+
+287
+00:18:00,905 --> 00:18:05,625
+A probe that succeeds on your clever
+representation proves nothing,
+
+288
+00:18:05,665 --> 00:18:09,340
+until you have run it on the
+dumbest representation you have.
+
+289
+00:18:09,824 --> 00:18:11,734
+Now, the eight numbers.
+
+290
+00:18:12,304 --> 00:18:16,449
+Read them in a straight line, which is
+the simplest thing a read-out can do:
+
+291
+00:18:16,644 --> 00:18:19,059
+a weighted sum, and nothing else.
+
+292
+00:18:19,604 --> 00:18:22,304
+It gets the vertical
+position roughly right,
+
+293
+00:18:22,344 --> 00:18:25,084
+and the horizontal position badly wrong.
+
+294
+00:18:25,344 --> 00:18:28,154
+Then ask the same question differently.
+
+295
+00:18:28,384 --> 00:18:32,484
+Take the ten training images whose
+eight numbers are closest to these,
+
+296
+00:18:32,524 --> 00:18:34,524
+and average their positions.
+
+297
+00:18:34,564 --> 00:18:37,794
+That recovers where the
+point is almost exactly.
+
+298
+00:18:38,124 --> 00:18:40,284
+So the position is in there.
+
+299
+00:18:40,324 --> 00:18:43,224
+It is simply not written
+along straight lines.
+
+300
+00:18:43,866 --> 00:18:45,296
+And you can see why.
+
+301
+00:18:45,546 --> 00:18:49,906
+Take each of the eight numbers,
+and colour the whole room by its value.
+
+302
+00:18:49,946 --> 00:18:53,526
+You do not get eight ramps,
+rising from left to right.
+
+303
+00:18:53,566 --> 00:18:55,306
+You get slow waves.
+
+304
+00:18:55,666 --> 00:18:59,806
+One or two hills, one or two
+valleys, several pixels wide,
+
+305
+00:18:59,846 --> 00:19:02,286
+changing gently as the point moves.
+
+306
+00:19:02,526 --> 00:19:06,286
+You cannot build a ramp by
+adding up hills and valleys.
+
+307
+00:19:06,326 --> 00:19:09,346
+That is the whole reason the
+straight-line read fails.
+
+308
+00:19:09,486 --> 00:19:13,088
+Not an absence of knowledge.
+A shape of knowledge.
+
+309
+00:19:13,320 --> 00:19:16,277
+Which brings the result we did not expect.
+
+310
+00:19:16,992 --> 00:19:20,262
+Take the same network
+before any training at all.
+
+311
+00:19:20,372 --> 00:19:21,992
+Weights drawn at random.
+
+312
+00:19:22,032 --> 00:19:26,007
+It has never seen this world,
+it has never predicted anything.
+
+313
+00:19:26,552 --> 00:19:28,657
+Probe it with the nearest neighbours.
+
+314
+00:19:28,772 --> 00:19:32,252
+The position is already there,
+almost perfectly.
+
+315
+00:19:32,592 --> 00:19:37,332
+A network full of random numbers already
+keeps track of where the point is.
+
+316
+00:19:37,372 --> 00:19:42,868
+Of course it does: it is a stack of small
+filters, and a bright spot survives them.
+
+317
+00:19:43,200 --> 00:19:45,790
+So what did the training actually buy?
+
+318
+00:19:46,320 --> 00:19:50,020
+The straight-line reads of where
+the point is all got better.
+
+319
+00:19:50,060 --> 00:19:54,155
+But the thing that matters for the
+rest of the film is something else.
+
+320
+00:19:57,120 --> 00:20:01,197
+Ask: how far apart do two
+positions have to be before their
+
+321
+00:20:01,237 --> 00:20:05,462
+representations are as different
+as two positions picked at random?
+
+322
+00:20:05,557 --> 00:20:07,837
+Call that becoming strangers.
+
+323
+00:20:08,297 --> 00:20:13,797
+In the raw pixels, two positions become
+strangers at two to three pixels apart.
+
+324
+00:20:14,277 --> 00:20:19,437
+The spot is about one pixel wide,
+so once it has moved two or three pixels,
+
+325
+00:20:19,477 --> 00:20:22,357
+the two images have
+nothing left in common.
+
+326
+00:20:22,397 --> 00:20:25,592
+The untrained network
+inherits exactly that.
+
+327
+00:20:26,097 --> 00:20:31,462
+The trained model does not become a
+stranger to itself until about five pixels.
+
+328
+00:20:31,797 --> 00:20:36,937
+At three or four pixels apart, where the
+two images share almost no pixel at all,
+
+329
+00:20:36,977 --> 00:20:40,152
+its eight numbers are still
+clearly close together.
+
+330
+00:20:41,655 --> 00:20:44,075
+Training widened what nearby means.
+
+331
+00:20:44,315 --> 00:20:47,255
+We think we know why,
+though we cannot prove it:
+
+332
+00:20:47,295 --> 00:20:50,975
+the point never moves more than
+about two pixels at a time,
+
+333
+00:20:51,015 --> 00:20:53,915
+and its next position
+is easier to predict if
+
+334
+00:20:53,955 --> 00:20:57,352
+the numbers change smoothly
+from one step to the next.
+
+335
+00:20:58,138 --> 00:20:59,578
+And now the limit.
+
+336
+00:20:59,618 --> 00:21:02,178
+Beyond six pixels, that curve goes flat.
+
+337
+00:21:02,218 --> 00:21:06,598
+Two positions ten pixels apart
+and two positions twenty pixels
+
+338
+00:21:06,638 --> 00:21:10,903
+apart look just as different as
+two positions picked at random.
+
+339
+00:21:11,318 --> 00:21:13,868
+Close up, this space is a map.
+
+340
+00:21:14,138 --> 00:21:16,320
+Far away, it is a fog.
+
+341
+00:21:17,068 --> 00:21:18,968
+One last thing about this act,
+
+342
+00:21:19,008 --> 00:21:23,563
+and it is the kind of thing that only shows
+up when you build the thing yourself.
+
+343
+00:21:23,768 --> 00:21:28,148
+Everything here runs on one loop:
+turn the image into numbers,
+
+344
+00:21:28,188 --> 00:21:33,198
+predict the next numbers, compare with what
+actually happened, and reduce the gap.
+
+345
+00:21:33,528 --> 00:21:37,913
+But notice what is being trained.
+Not just the prediction.
+
+346
+00:21:39,048 --> 00:21:40,793
+The numbers themselves.
+
+347
+00:21:41,208 --> 00:21:43,953
+Which means there is a free way to win.
+
+348
+00:21:44,660 --> 00:21:48,010
+Make every image give
+the same eight numbers.
+
+349
+00:21:48,380 --> 00:21:52,460
+Then the prediction is always right.
+The gap is always zero.
+
+350
+00:21:52,500 --> 00:21:56,980
+The error falls to almost nothing,
+and it stays there.
+
+351
+00:21:57,880 --> 00:21:59,391
+And the map is gone.
+
+352
+00:22:00,053 --> 00:22:03,813
+We ran it, in the same two rooms.
+The error collapses.
+
+353
+00:22:03,853 --> 00:22:07,318
+And the eight numbers almost stop moving.
+
+354
+00:22:07,373 --> 00:22:08,433
+From image to image,
+
+355
+00:22:08,473 --> 00:22:13,043
+they vary nearly four hundred times less
+than in the model we have been reading.
+
+356
+00:22:13,083 --> 00:22:16,639
+A model that predicts
+nothing is never wrong.
+
+357
+00:22:17,441 --> 00:22:22,041
+And this is not a cosmetic problem,
+which is what we assumed before measuring it.
+
+358
+00:22:22,081 --> 00:22:26,481
+Probe the collapsed model and the
+information is not just shrunk.
+
+359
+00:22:26,521 --> 00:22:28,116
+Most of it is gone.
+
+360
+00:22:28,321 --> 00:22:32,266
+The nearest neighbours find the
+position a third as well as before.
+
+361
+00:22:32,361 --> 00:22:35,704
+Which room, and the doorway,
+fall to chance.
+
+362
+00:22:35,907 --> 00:22:39,557
+With one exception,
+and it is a beautiful one.
+
+363
+00:22:40,827 --> 00:22:43,742
+One thing holds up better
+than all the rest.
+
+364
+00:22:43,867 --> 00:22:45,172
+The brightness.
+
+365
+00:22:45,607 --> 00:22:46,917
+Think about why.
+
+366
+00:22:47,147 --> 00:22:49,367
+The brightness never changes during a run.
+
+367
+00:22:49,407 --> 00:22:52,872
+So it costs the prediction
+nothing to keep it.
+
+368
+00:22:53,027 --> 00:22:56,467
+The position changes every time
+the agent presses something,
+
+369
+00:22:56,507 --> 00:22:58,582
+so predicting it is work.
+
+370
+00:22:58,887 --> 00:23:02,691
+A collapsed model keeps best
+what it never had to predict.
+
+371
+00:23:03,525 --> 00:23:06,365
+So a model like this needs a guard:
+
+372
+00:23:06,465 --> 00:23:08,925
+something that keeps
+those numbers spread out,
+
+373
+00:23:08,965 --> 00:23:11,435
+whether the prediction wants it or not.
+
+374
+00:23:11,705 --> 00:23:16,320
+There is a small industry of such guards,
+and we do not need their names here.
+
+375
+00:23:16,425 --> 00:23:19,325
+What matters is this: without one,
+
+376
+00:23:19,365 --> 00:23:22,085
+the whole thing quietly
+destroys its own map
+
+377
+00:23:22,125 --> 00:23:25,446
+while its error report
+says everything is fine.
+
+378
+00:23:25,940 --> 00:23:29,400
+So, what does a machine keep
+when it learns a world?
+
+379
+00:23:29,780 --> 00:23:33,000
+It doesn't keep a picture,
+or a list of places.
+
+380
+00:23:33,040 --> 00:23:37,000
+It keeps eight numbers,
+and together they form a space.
+
+381
+00:23:37,140 --> 00:23:40,860
+The model had to learn what
+nearby means in that space.
+
+382
+00:23:40,900 --> 00:23:44,740
+It holds the shape of the room,
+it goes blank beyond a few pixels,
+
+383
+00:23:44,780 --> 00:23:48,505
+and the model would have thrown it
+all away if nobody had stopped it.
+
+384
+00:23:48,600 --> 00:23:50,267
+A map you can read.
+
+385
+00:23:50,532 --> 00:23:51,840
+Now let us use it.
+
+386
+00:23:58,344 --> 00:24:00,564
+Go back to Tolman's paper for a moment,
+
+387
+00:24:00,604 --> 00:24:05,369
+because there is a second thing in it,
+and it is the reason this act exists.
+
+388
+00:24:06,364 --> 00:24:09,064
+Tolman noticed that at a fork in a maze,
+
+389
+00:24:09,104 --> 00:24:13,674
+a rat often does something that a
+stimulus and a response cannot explain.
+
+390
+00:24:13,784 --> 00:24:17,914
+It stops. It looks down one arm.
+Then down the other.
+
+391
+00:24:17,954 --> 00:24:21,904
+Sometimes it leans into one,
+backs out, and leans into the other.
+
+392
+00:24:21,944 --> 00:24:24,264
+And then it chooses.
+
+393
+00:24:26,431 --> 00:24:29,571
+The behaviourists of the nineteen
+thirties had a name for this,
+
+394
+00:24:29,611 --> 00:24:32,406
+and the name gives the whole game away.
+
+395
+00:24:32,591 --> 00:24:35,951
+They called it vicarious trial and error.
+
+396
+00:24:36,271 --> 00:24:40,191
+Trial and error, but vicarious.
+Not in the world.
+
+397
+00:24:40,231 --> 00:24:41,246
+Somewhere else.
+
+398
+00:24:41,851 --> 00:24:45,481
+Which is almost exactly Craik's
+sentence from the first act.
+
+399
+00:24:45,571 --> 00:24:49,631
+Try out various alternatives,
+conclude which is the best of them,
+
+400
+00:24:49,671 --> 00:24:53,151
+react to future situations
+before they arise.
+
+401
+00:24:53,360 --> 00:24:56,153
+Fifty-nine years after Tolman's paper,
+
+402
+00:24:56,193 --> 00:24:59,353
+two researchers in Minnesota
+put electrodes in that map,
+
+403
+00:24:59,393 --> 00:25:02,433
+and watched what it
+does during that pause.
+
+404
+00:25:03,293 --> 00:25:08,373
+Adam Johnson and David Redish recorded
+enough place cells at once to decode,
+
+405
+00:25:08,413 --> 00:25:12,533
+moment by moment, the position
+the hippocampus was representing.
+
+406
+00:25:12,573 --> 00:25:16,508
+Not where the rat was.
+What the map was saying.
+
+407
+00:25:17,342 --> 00:25:22,962
+At the fork, while the animal stands still,
+the decoded position leaves the animal.
+
+408
+00:25:23,002 --> 00:25:25,712
+It sweeps forward, down one arm.
+
+409
+00:25:25,862 --> 00:25:28,902
+Then it comes back,
+and sweeps down the other.
+
+410
+00:25:29,422 --> 00:25:31,896
+Forward, by preference, and not backward.
+
+411
+00:25:34,742 --> 00:25:40,067
+The rat is standing at a fork, and its
+map is going down both arms without it.
+
+412
+00:25:40,342 --> 00:25:45,727
+Craik wrote that sentence as a hypothesis
+about what a brain would have to do.
+
+413
+00:25:46,762 --> 00:25:48,647
+There it is, in a rat.
+
+414
+00:25:51,785 --> 00:25:54,795
+So: a map is good for
+knowing where you are.
+
+415
+00:25:54,865 --> 00:25:58,960
+But a map you can run forward is
+good for something else entirely.
+
+416
+00:25:59,125 --> 00:26:02,920
+It lets you be wrong somewhere
+that does not cost anything.
+
+417
+00:26:03,465 --> 00:26:05,155
+Our machine has a map.
+
+418
+00:26:05,645 --> 00:26:06,833
+Can it do that?
+
+419
+00:26:07,680 --> 00:26:11,251
+Here is the job.
+The point starts somewhere.
+
+420
+00:26:11,291 --> 00:26:14,986
+A target appears somewhere else,
+often in the other room.
+
+421
+00:26:15,111 --> 00:26:19,436
+The machine has forty steps to get
+within a pixel and a half of it.
+
+422
+00:26:19,591 --> 00:26:24,991
+It has no map of the rooms, no path
+finder, no instruction about walls.
+
+423
+00:26:25,171 --> 00:26:26,351
+It has the eight numbers,
+
+424
+00:26:26,391 --> 00:26:29,071
+and the one thing it
+learned by predicting:
+
+425
+00:26:29,111 --> 00:26:32,027
+what its own actions do to those numbers.
+
+426
+00:26:34,200 --> 00:26:38,266
+So it does the only thing it
+can do. It makes things up.
+
+427
+00:26:38,306 --> 00:26:43,921
+It invents a hundred plans at random.
+Each plan is ten moves long.
+
+428
+00:26:44,026 --> 00:26:48,351
+It imagines all hundred of them,
+in its own head, without moving:
+
+429
+00:26:48,426 --> 00:26:49,426
+for each plan,
+
+430
+00:26:49,466 --> 00:26:52,026
+it runs its own prediction
+ten steps forward
+
+431
+00:26:52,066 --> 00:26:55,500
+and asks how close that
+lands to the target.
+
+432
+00:26:55,540 --> 00:27:00,020
+Then it keeps the ten best, draws a
+hundred new plans around those ten,
+
+433
+00:27:00,060 --> 00:27:02,895
+and does it again, ten times over.
+
+434
+00:27:03,800 --> 00:27:09,495
+In total, that's ten thousand imagined
+steps, and a thousand plans to rank.
+
+435
+00:27:10,000 --> 00:27:13,670
+And it takes less than a second,
+on one processor core.
+
+436
+00:27:14,978 --> 00:27:16,323
+Watch it narrow.
+
+437
+00:27:16,418 --> 00:27:20,678
+In the first round, the best of the
+hundred plans gets reasonably close,
+
+438
+00:27:20,718 --> 00:27:24,778
+and the average of the ten
+best is three times worse.
+
+439
+00:27:24,938 --> 00:27:28,458
+By the tenth round, the plans have
+stopped disagreeing with each other,
+
+440
+00:27:28,498 --> 00:27:34,023
+and the best one lands, in imagination,
+almost exactly on the target.
+
+441
+00:27:34,520 --> 00:27:37,487
+Then it executes that plan for real.
+
+442
+00:27:37,832 --> 00:27:39,572
+The point goes through the doorway,
+
+443
+00:27:39,612 --> 00:27:43,152
+and stops four tenths of
+a pixel from the target.
+
+444
+00:27:43,192 --> 00:27:45,957
+It has never been told
+where the doorway is.
+
+445
+00:27:46,152 --> 00:27:48,852
+It worked out, in its own imagination,
+
+446
+00:27:48,892 --> 00:27:53,479
+that going through the gap is the way to
+get the two sets of numbers to agree.
+
+447
+00:27:53,800 --> 00:27:57,277
+That is the rat at the fork,
+with a bigger budget.
+
+448
+00:28:15,815 --> 00:28:17,375
+Now the honest version,
+
+449
+00:28:17,415 --> 00:28:21,715
+which is a hundred episodes instead
+of one well chosen example.
+
+450
+00:28:21,755 --> 00:28:24,035
+Targets scattered anywhere,
+
+451
+00:28:24,075 --> 00:28:27,590
+usually in the other room,
+typically fifteen pixels away.
+
+452
+00:28:30,598 --> 00:28:34,818
+Press buttons at random, and you reach
+the target seven times out of a hundred.
+
+453
+00:28:34,858 --> 00:28:38,978
+With the learned model doing
+the imagining: thirty-one.
+
+454
+00:28:39,018 --> 00:28:41,803
+Four and a half times better than chance.
+
+455
+00:28:42,438 --> 00:28:45,073
+And still sixty-nine failures.
+
+456
+00:28:45,326 --> 00:28:49,366
+So we sorted the hundred episodes
+by how far away the target was.
+
+457
+00:28:49,406 --> 00:28:51,586
+And the failure has a shape.
+
+458
+00:28:51,626 --> 00:28:57,346
+When the target was less than six
+pixels away: eleven out of eleven.
+
+459
+00:28:57,386 --> 00:28:58,436
+Perfect.
+
+460
+00:28:58,986 --> 00:29:03,413
+Six to twelve pixels:
+seventeen out of twenty-four.
+
+461
+00:29:03,453 --> 00:29:09,402
+Twelve pixels or more, which is most
+of them: three out of sixty-five.
+
+462
+00:29:10,000 --> 00:29:11,648
+You already know why.
+
+463
+00:29:11,978 --> 00:29:13,463
+Act two measured it.
+
+464
+00:29:13,618 --> 00:29:17,128
+Under about five pixels,
+this space is a map.
+
+465
+00:29:17,258 --> 00:29:21,118
+Beyond that, the distance between two
+positions stops meaning anything:
+
+466
+00:29:21,158 --> 00:29:25,428
+twelve pixels away and twenty
+pixels away look equally far,
+
+467
+00:29:25,598 --> 00:29:29,063
+which is to say, as far as
+two points picked at random.
+
+468
+00:29:29,298 --> 00:29:33,748
+The planner can see the target
+exactly as far as the map is a map.
+
+469
+00:29:33,938 --> 00:29:39,122
+Beyond that, it is choosing between a hundred
+plans that all look equally hopeless.
+
+470
+00:29:39,848 --> 00:29:42,813
+And now the measurement
+that changes the lesson.
+
+471
+00:29:43,168 --> 00:29:48,448
+We took the imagination away, and gave the
+planner the real world as its simulator.
+
+472
+00:29:48,488 --> 00:29:52,238
+A perfect model.
+No prediction error at all.
+
+473
+00:29:52,608 --> 00:29:56,458
+Same objective, same budget,
+same hundred episodes.
+
+474
+00:29:56,498 --> 00:30:00,628
+Thirty-three out of a hundred,
+instead of thirty-one.
+
+475
+00:30:00,668 --> 00:30:06,588
+At long range, the two score exactly
+the same: three out of sixty-five.
+
+476
+00:30:06,628 --> 00:30:09,128
+So the dream was never the bottleneck.
+
+477
+00:30:09,168 --> 00:30:12,348
+A flawless simulator,
+pointed at the same goal,
+
+478
+00:30:12,388 --> 00:30:16,793
+with the same way of measuring progress,
+fails in the same places.
+
+479
+00:30:17,078 --> 00:30:18,768
+Change one thing.
+
+480
+00:30:18,848 --> 00:30:23,948
+Keep the perfect simulator, and stop
+measuring progress in the model's own space.
+
+481
+00:30:24,328 --> 00:30:27,128
+Measure it as the distance
+to the target in the room,
+
+482
+00:30:27,168 --> 00:30:30,768
+in a straight line:
+eighty-seven out of a hundred.
+
+483
+00:30:30,808 --> 00:30:34,268
+Measure it as the distance along
+a path that goes round the wall:
+
+484
+00:30:34,308 --> 00:30:36,764
+a hundred out of a hundred.
+
+485
+00:30:38,145 --> 00:30:42,610
+Imagining is not the hard part.
+Knowing what to aim for is.
+
+486
+00:30:43,440 --> 00:30:46,060
+One more limit, and then the good news.
+
+487
+00:30:46,100 --> 00:30:50,560
+We measured how fast the imagination
+goes wrong on its own terms.
+
+488
+00:30:50,860 --> 00:30:53,100
+Over fifteen imagined steps,
+
+489
+00:30:53,140 --> 00:30:58,560
+the point it imagines drifts from two
+tenths of a pixel to almost a whole pixel.
+
+490
+00:30:58,880 --> 00:31:03,925
+So a dream of ten steps is useful.
+A dream of a hundred would not be.
+
+491
+00:31:04,520 --> 00:31:09,080
+And the people building the big systems
+are all trying to buy the same thing:
+
+492
+00:31:09,180 --> 00:31:11,675
+more steps before the dream rots.
+
+493
+00:31:12,535 --> 00:31:15,235
+Which brings us to the most
+remarkable thing in this film,
+
+494
+00:31:15,275 --> 00:31:19,550
+and it was measured in nineteen
+ninety-four, in three rats.
+
+495
+00:31:19,975 --> 00:31:24,555
+Matthew Wilson and Bruce McNaughton
+recorded place cells while a rat explored,
+
+496
+00:31:24,595 --> 00:31:26,955
+and then while the same rat slept.
+
+497
+00:31:26,995 --> 00:31:31,642
+And they compared the sleep after
+the run with the sleep before it.
+
+498
+00:31:32,873 --> 00:31:34,778
+Cells whose places overlapped,
+
+499
+00:31:34,853 --> 00:31:37,953
+so cells that had fired together
+while the animal was walking,
+
+500
+00:31:37,993 --> 00:31:41,693
+fired together again during
+the sleep that followed.
+
+501
+00:31:41,733 --> 00:31:44,218
+More than they had
+during the sleep before.
+
+502
+00:31:44,893 --> 00:31:45,853
+Cells that had been idle,
+
+503
+00:31:45,893 --> 00:31:50,228
+or whose places were nowhere near
+each other, did nothing of the sort.
+
+504
+00:31:50,313 --> 00:31:54,573
+Something about the walk was being
+re-expressed in a sleeping brain.
+
+505
+00:31:55,323 --> 00:31:58,323
+Seven years later, in the same laboratory,
+
+506
+00:31:58,363 --> 00:32:01,648
+Kenway Louie and Matthew
+Wilson found the rest of it.
+
+507
+00:32:01,743 --> 00:32:06,203
+In rapid eye movement sleep, it is not
+only that the cells come back together.
+
+508
+00:32:06,243 --> 00:32:10,143
+The whole sequence comes back.
+In the right order.
+
+509
+00:32:10,403 --> 00:32:15,243
+And this is the part that is hard
+to read calmly: at the same speed.
+
+510
+00:32:15,563 --> 00:32:20,736
+Tens of seconds, minutes of behaviour,
+replayed at the speed it happened.
+
+511
+00:32:21,283 --> 00:32:23,083
+A rat ran a route.
+
+512
+00:32:23,123 --> 00:32:26,623
+Later, while it slept,
+the map ran it again.
+
+513
+00:32:27,123 --> 00:32:30,443
+Whether that is a dream in the
+sense that you mean the word is
+
+514
+00:32:30,483 --> 00:32:35,303
+not something a measurement can settle,
+and this film will not pretend otherwise.
+
+515
+00:32:35,403 --> 00:32:37,749
+What is measured is the replay.
+
+516
+00:32:39,667 --> 00:32:42,267
+And there is a last piece
+of evidence, from people,
+
+517
+00:32:42,307 --> 00:32:45,157
+and it closes the circle of this act.
+
+518
+00:32:45,767 --> 00:32:46,767
+In two thousand and seven,
+
+519
+00:32:46,827 --> 00:32:51,147
+a group in London worked with
+five patients whose hippocampus,
+
+520
+00:32:51,187 --> 00:32:54,927
+that same structure,
+was damaged on both sides.
+
+521
+00:32:55,367 --> 00:32:57,967
+These patients cannot form new memories.
+
+522
+00:32:58,007 --> 00:33:01,687
+That was already known.
+The question was different.
+
+523
+00:33:01,727 --> 00:33:05,502
+They were asked to imagine
+something that had never happened.
+
+524
+00:33:05,847 --> 00:33:07,227
+Lying on a beach.
+
+525
+00:33:07,527 --> 00:33:09,112
+Standing in a museum.
+
+526
+00:33:09,907 --> 00:33:12,127
+Four of the five could not do it.
+
+527
+00:33:12,167 --> 00:33:16,007
+Not because they refused,
+and not because they could not speak.
+
+528
+00:33:16,250 --> 00:33:20,870
+They produced fragments,
+like grains of sand, or a ship's horn.
+
+529
+00:33:20,910 --> 00:33:24,210
+They had the pieces,
+with no scene to hold them.
+
+530
+00:33:25,080 --> 00:33:26,998
+If the London group is right,
+
+531
+00:33:27,038 --> 00:33:31,078
+the organ that holds the map of where
+you have been is also the organ
+
+532
+00:33:31,118 --> 00:33:33,773
+that builds the places
+you have never been.
+
+533
+00:33:34,258 --> 00:33:38,487
+Damage it, and you lose the past
+and the future in the same stroke.
+
+534
+00:33:41,010 --> 00:33:43,210
+Now let's put all of that together.
+
+535
+00:33:43,250 --> 00:33:46,650
+The map sweeps forward when
+there's a choice to make.
+
+536
+00:33:46,690 --> 00:33:49,090
+It runs the day again at night.
+
+537
+00:33:49,170 --> 00:33:52,955
+And when it's damaged,
+imagination seems to go with it.
+
+538
+00:33:53,390 --> 00:33:57,530
+That is not a filing cabinet.
+That is a simulator.
+
+539
+00:34:00,761 --> 00:34:02,041
+In two thousand and eighteen,
+
+540
+00:34:02,081 --> 00:34:07,121
+David Ha and Jürgen Schmidhuber
+published a paper called World Models.
+
+541
+00:34:07,161 --> 00:34:10,391
+It is the reason this film
+has the title it has.
+
+542
+00:34:11,081 --> 00:34:14,691
+They did it in two steps,
+and the order matters.
+
+543
+00:34:16,973 --> 00:34:18,463
+First, the car.
+
+544
+00:34:18,653 --> 00:34:22,153
+A model watched a racing game,
+learned to predict what came next,
+
+545
+00:34:22,193 --> 00:34:25,038
+and could then generate the game itself.
+
+546
+00:34:25,193 --> 00:34:27,833
+On the right of your
+screen is not the game.
+
+547
+00:34:27,873 --> 00:34:30,733
+It is the model's own continuation of it.
+
+548
+00:34:30,773 --> 00:34:34,713
+The driver that was trained in the real game
+can be dropped into that hallucination,
+
+549
+00:34:34,753 --> 00:34:36,318
+and it drives.
+
+550
+00:34:36,894 --> 00:34:40,514
+Then the second experiment,
+which is the one that matters.
+
+551
+00:34:40,554 --> 00:34:43,709
+A different game: dodge the incoming fire.
+
+552
+00:34:43,834 --> 00:34:47,524
+This time they did not train
+the agent in the game at all.
+
+553
+00:34:47,814 --> 00:34:50,414
+They trained it inside the dream.
+
+554
+00:34:50,594 --> 00:34:55,954
+The agent spent its entire education
+in a world generated by its own model,
+
+555
+00:34:55,994 --> 00:35:00,444
+a world that does not exist,
+built out of its own predictions.
+
+556
+00:35:00,754 --> 00:35:05,134
+And then they put it in the
+real game. It played it well.
+
+557
+00:35:05,174 --> 00:35:07,279
+Well enough to count as solving it.
+
+558
+00:35:07,478 --> 00:35:11,998
+And one thing went wrong in a way that
+is worth more than if it had gone right.
+
+559
+00:35:12,638 --> 00:35:17,853
+Left alone in a dream it could influence,
+the agent found the dream's weak spot.
+
+560
+00:35:17,898 --> 00:35:22,598
+It discovered a way of behaving that its
+own model could not simulate properly,
+
+561
+00:35:22,638 --> 00:35:27,118
+a corner of its imagination where
+the danger simply stopped happening.
+
+562
+00:35:27,158 --> 00:35:29,238
+And it went and lived there.
+
+563
+00:35:29,738 --> 00:35:34,618
+It had not learned to survive.
+It had learned to break its own dream.
+
+564
+00:35:35,198 --> 00:35:39,218
+The fix was to make the dream
+less predictable on purpose,
+
+565
+00:35:39,258 --> 00:35:44,288
+by adding noise to it, so that its
+flaws became much harder to exploit.
+
+566
+00:35:44,618 --> 00:35:50,668
+A machine that cheats in its own imagination,
+and the cure is uncertainty.
+
+567
+00:35:51,198 --> 00:35:54,227
+Remember that agent.
+It comes back at the very end.
+
+568
+00:35:54,727 --> 00:35:56,862
+None of which was new as an idea.
+
+569
+00:35:57,187 --> 00:36:01,282
+In nineteen ninety-one, Richard
+Sutton had written the recipe down:
+
+570
+00:36:01,567 --> 00:36:03,987
+an agent that learns from real experience,
+
+571
+00:36:04,027 --> 00:36:09,397
+and then goes on learning from experience
+it generates itself, between actions.
+
+572
+00:36:09,627 --> 00:36:11,667
+He called it Dyna.
+
+573
+00:36:11,707 --> 00:36:16,032
+Three years later, three sleeping
+rats gave it a biological cousin.
+
+574
+00:36:17,098 --> 00:36:19,498
+What has happened since is scale.
+
+575
+00:36:19,978 --> 00:36:24,058
+A line of systems called Dreamer
+practises its behaviour in imagination,
+
+576
+00:36:24,098 --> 00:36:26,358
+inside its own model.
+
+577
+00:36:26,458 --> 00:36:28,698
+One of them was the first to find diamonds
+
+578
+00:36:28,738 --> 00:36:32,168
+in Minecraft without a
+single human example.
+
+579
+00:36:32,238 --> 00:36:35,418
+The most recent one got there from
+recordings of people playing,
+
+580
+00:36:35,458 --> 00:36:38,259
+without ever touching the game itself.
+
+581
+00:36:38,666 --> 00:36:40,786
+And another system, called MuZero,
+
+582
+00:36:40,826 --> 00:36:46,011
+plans inside its own model without ever
+predicting a picture of the future.
+
+583
+00:36:46,606 --> 00:36:50,316
+Which is a hint, and it is
+the question of the last act.
+
+584
+00:36:50,708 --> 00:36:55,793
+Everything we have seen imagines in a
+space the machine invented for itself.
+
+585
+00:36:56,088 --> 00:37:00,058
+Eight numbers in our case,
+a few thousand in the real systems.
+
+586
+00:37:00,108 --> 00:37:03,688
+And that space has one
+glaring inconvenience.
+
+587
+00:37:04,128 --> 00:37:06,033
+You cannot watch it.
+
+588
+00:37:06,268 --> 00:37:09,728
+A dream you can actually look
+at would be worth something.
+
+589
+00:37:09,768 --> 00:37:12,628
+It would be checkable.
+It would be shareable.
+
+590
+00:37:12,668 --> 00:37:14,213
+You could drive in it.
+
+591
+00:37:14,968 --> 00:37:17,508
+Half of this field thinks
+that is the whole point.
+
+592
+00:37:17,548 --> 00:37:21,063
+And the other half thinks it is a trap.
+
+593
+00:37:26,840 --> 00:37:28,971
+There is another way to
+build a world model,
+
+594
+00:37:29,011 --> 00:37:34,551
+and in the last two years it has produced
+the most spectacular things in this field.
+
+595
+00:37:35,231 --> 00:37:39,966
+Do not compress the world into eight
+numbers, or into eight thousand.
+
+596
+00:37:40,331 --> 00:37:43,919
+Predict the picture.
+All of it. Every frame.
+
+597
+00:37:44,383 --> 00:37:46,423
+As of two thousand and twenty-six,
+
+598
+00:37:46,463 --> 00:37:50,088
+systems of this kind generate
+worlds you can walk around in.
+
+599
+00:37:50,183 --> 00:37:52,743
+You give a sentence, you get a place.
+
+600
+00:37:52,783 --> 00:37:55,703
+You press forward,
+and the next frame arrives.
+
+601
+00:37:55,743 --> 00:38:01,403
+You turn around, and in the good cases,
+what was behind you is still roughly there.
+
+602
+00:38:01,523 --> 00:38:04,143
+No map of that world was ever built.
+
+603
+00:38:04,183 --> 00:38:07,968
+There is no room in memory
+with a wall and a door in it.
+
+604
+00:38:08,103 --> 00:38:12,876
+Every frame is predicted, from the frames
+before it and from what you just did.
+
+605
+00:38:13,871 --> 00:38:17,711
+And the appeal is obvious,
+which is why the money is there.
+
+606
+00:38:17,811 --> 00:38:20,551
+A world you can watch is
+a world you can check.
+
+607
+00:38:20,591 --> 00:38:23,411
+You can show it to someone.
+You can drive in it.
+
+608
+00:38:23,451 --> 00:38:26,351
+You can generate a situation
+your robot has never met,
+
+609
+00:38:26,391 --> 00:38:29,534
+as many times as you like,
+and train on it.
+
+610
+00:38:30,127 --> 00:38:33,267
+Render everything. The world as video.
+
+611
+00:38:33,827 --> 00:38:36,702
+So why would anybody do anything else?
+
+612
+00:38:37,365 --> 00:38:40,865
+Because of a measurement we can
+do in the smallest world we have,
+
+613
+00:38:40,905 --> 00:38:44,525
+and which is easier to
+feel than to argue about.
+
+614
+00:38:44,890 --> 00:38:46,630
+Take these three pictures.
+
+615
+00:38:46,670 --> 00:38:50,010
+The first one is a square
+on a noisy background.
+
+616
+00:38:50,050 --> 00:38:55,210
+In the second one, the square hasn't moved
+at all, but we've redrawn the background.
+
+617
+00:38:55,250 --> 00:39:00,670
+In the third one, the background is the same,
+and the square has moved by one pixel.
+
+618
+00:39:01,135 --> 00:39:04,050
+Which of the two is more
+different from the first?
+
+619
+00:39:04,600 --> 00:39:06,599
+Measure it the obvious way.
+
+620
+00:39:06,829 --> 00:39:10,729
+Subtract the pictures, square the
+differences, take the average.
+
+621
+00:39:10,769 --> 00:39:15,299
+It is the standard way to say how
+far one picture is from another.
+
+622
+00:39:15,349 --> 00:39:18,189
+The picture where the state
+of the world changed is three
+
+623
+00:39:18,229 --> 00:39:21,619
+times closer than the picture
+where nothing happened at all.
+
+624
+00:39:21,769 --> 00:39:22,689
+In pixels,
+
+625
+00:39:22,729 --> 00:39:27,739
+redrawing the wallpaper counts for more
+than moving the thing that matters.
+
+626
+00:39:28,200 --> 00:39:31,479
+And it gets worse. Move the
+square further and further,
+
+627
+00:39:31,519 --> 00:39:35,824
+and the distance in pixels stops
+growing after three pixels.
+
+628
+00:39:36,119 --> 00:39:38,659
+Beyond that, the two
+squares no longer overlap,
+
+629
+00:39:38,699 --> 00:39:43,184
+and a shift of ten pixels looks
+exactly like a shift of three.
+
+630
+00:39:43,491 --> 00:39:46,841
+Think about what that does to
+everything in the last act.
+
+631
+00:39:46,971 --> 00:39:50,891
+A machine that imagines a
+thousand plans has to score them.
+
+632
+00:39:50,931 --> 00:39:52,271
+If it scores them in pixels,
+
+633
+00:39:52,311 --> 00:39:56,996
+then past three pixels it cannot
+tell whether it is getting closer.
+
+634
+00:39:57,051 --> 00:39:59,231
+The plan that nearly arrives and the plan
+
+635
+00:39:59,271 --> 00:40:02,516
+that goes nowhere come
+back with the same number.
+
+636
+00:40:02,971 --> 00:40:05,951
+The pixel distance mostly
+measures the noise.
+
+637
+00:40:05,991 --> 00:40:07,357
+Not the state.
+
+638
+00:40:08,055 --> 00:40:11,500
+So what does a space the
+machine learned by itself do?
+
+639
+00:40:11,755 --> 00:40:13,720
+The second act measured it.
+
+640
+00:40:14,155 --> 00:40:19,075
+Two positions become strangers at two or
+three pixels apart in the raw pixels,
+
+641
+00:40:19,115 --> 00:40:23,175
+and only at about five in
+the space the model built.
+
+642
+00:40:24,075 --> 00:40:26,070
+Beyond six, it is flat.
+
+643
+00:40:26,935 --> 00:40:31,065
+So: better than the pixels.
+By a factor of about two.
+
+644
+00:40:31,895 --> 00:40:35,035
+And past six pixels, just as blind.
+
+645
+00:40:35,795 --> 00:40:40,790
+That is the state of this argument,
+in a world with one point and one wall.
+
+646
+00:40:41,355 --> 00:40:45,090
+Both sides of the schism are
+arguing about how to fix that.
+
+647
+00:40:45,725 --> 00:40:50,065
+The other school starts from that,
+and states it as a principle.
+
+648
+00:40:50,425 --> 00:40:51,905
+In two thousand and twenty-two,
+
+649
+00:40:51,945 --> 00:40:55,905
+Yann LeCun wrote a long proposal
+for how to build a machine
+
+650
+00:40:55,945 --> 00:41:00,675
+that understands the world,
+and its central claim is a refusal.
+
+651
+00:41:00,945 --> 00:41:05,918
+Do not predict the pixels. You cannot,
+and you should not want to.
+
+652
+00:41:06,720 --> 00:41:09,739
+Here is the argument,
+and it is a good one.
+
+653
+00:41:09,949 --> 00:41:11,729
+Watch a branch in the wind.
+
+654
+00:41:11,769 --> 00:41:15,094
+You know, roughly,
+what the branch is about to do.
+
+655
+00:41:15,169 --> 00:41:18,769
+You have no idea what each
+individual leaf is about to do,
+
+656
+00:41:18,809 --> 00:41:22,854
+and nothing in the universe does,
+and it does not matter.
+
+657
+00:41:22,929 --> 00:41:26,049
+A model that insists on
+predicting every pixel of
+
+658
+00:41:26,089 --> 00:41:29,909
+that scene spends almost all
+of its effort on the leaves.
+
+659
+00:41:29,949 --> 00:41:33,339
+It is not just wasteful.
+It can be the whole job.
+
+660
+00:41:34,174 --> 00:41:37,644
+So predict in the space of
+representations instead.
+
+661
+00:41:37,914 --> 00:41:41,529
+Encode what you see.
+Encode what comes next.
+
+662
+00:41:41,794 --> 00:41:46,774
+And train the model to predict the second
+encoding from the first, plus the action.
+
+663
+00:41:46,814 --> 00:41:48,864
+Never draw a picture at all.
+
+664
+00:41:49,254 --> 00:41:51,919
+That is the family our
+small model belongs to.
+
+665
+00:41:52,154 --> 00:41:56,014
+It is also the family of published
+systems that watched more than a million
+
+666
+00:41:56,054 --> 00:42:01,699
+hours of video, and that now move real
+robot arms, in labs they had never seen.
+
+667
+00:42:01,872 --> 00:42:06,732
+And you have already seen the price,
+which is why this film spent an act on it.
+
+668
+00:42:06,772 --> 00:42:12,682
+You cannot watch it, only probe it,
+and what a probe reads depends on how you ask.
+
+669
+00:42:12,932 --> 00:42:16,972
+It can collapse, because a model
+free to invent its own space is
+
+670
+00:42:17,012 --> 00:42:20,072
+free to invent one where
+nothing ever happens.
+
+671
+00:42:20,112 --> 00:42:24,202
+And the space it does build
+is good near, and fog far.
+
+672
+00:42:28,450 --> 00:42:32,530
+So there are two schools.
+The first one renders everything.
+
+673
+00:42:32,570 --> 00:42:36,450
+You can watch what it does,
+but it has to be scored on pictures.
+
+674
+00:42:36,490 --> 00:42:38,950
+The second one works with abstractions.
+
+675
+00:42:38,990 --> 00:42:43,285
+You can't watch it, and it has to be
+guarded against its own laziness.
+
+676
+00:42:43,720 --> 00:42:45,691
+Nobody has settled this.
+
+677
+00:42:46,016 --> 00:42:47,401
+As of two thousand and twenty-six,
+
+678
+00:42:48,276 --> 00:42:51,456
+both sides are producing results
+that embarrass the other,
+
+679
+00:42:51,496 --> 00:42:54,096
+and the honest summary
+of the disagreement is
+
+680
+00:42:54,136 --> 00:42:59,051
+that it is a bet about where the uncertainty
+of the world should be allowed to live.
+
+681
+00:42:59,116 --> 00:43:01,740
+In the picture, or in the description.
+
+682
+00:43:02,640 --> 00:43:07,851
+The first film in this series was about a
+machine that can tell you how sure it is.
+
+683
+00:43:08,386 --> 00:43:13,531
+What it says and the signal inside it
+turned out to be two different things.
+
+684
+00:43:13,786 --> 00:43:15,631
+One line summed it up.
+
+685
+00:43:15,886 --> 00:43:18,704
+The verbal report is not the measurement.
+
+686
+00:43:19,325 --> 00:43:22,230
+Here is the same sentence, for worlds.
+
+687
+00:43:22,785 --> 00:43:25,765
+The rendering is not the understanding.
+
+688
+00:43:25,805 --> 00:43:28,865
+A model can paint you a flawless
+picture of the next second
+
+689
+00:43:28,905 --> 00:43:32,565
+and have understood nothing about it.
+And a model can understand
+
+690
+00:43:32,605 --> 00:43:37,040
+that the branch will bend without
+being able to show you a single leaf.
+
+691
+00:43:37,245 --> 00:43:40,005
+Which does not tell you
+which school is right.
+
+692
+00:43:40,045 --> 00:43:45,065
+It tells you that looking convincing
+is not evidence, in either direction.
+
+693
+00:43:45,105 --> 00:43:48,198
+And that is a thing worth
+carrying out of this film.
+
+694
+00:43:48,880 --> 00:43:51,015
+Which brings us back to a ball.
+
+695
+00:43:51,460 --> 00:43:55,240
+In the first minutes of this film,
+we rolled a ball behind a screen,
+
+696
+00:43:55,280 --> 00:43:59,790
+and you knew, without doing anything,
+which side it would come out.
+
+697
+00:43:59,920 --> 00:44:03,740
+We gave the same few frames to
+a model that generates video.
+
+698
+00:44:04,300 --> 00:44:06,837
+And the ball came out, every time.
+
+699
+00:44:07,102 --> 00:44:10,682
+Then we made it easier.
+We told it the answer:
+
+700
+00:44:10,722 --> 00:44:15,412
+one sentence added to the request,
+describing exactly what happens.
+
+701
+00:44:15,462 --> 00:44:19,537
+The ball rolls behind the panel,
+and comes out on the other side.
+
+702
+00:44:20,342 --> 00:44:23,252
+Both times, the ball never came out.
+
+703
+00:44:23,402 --> 00:44:27,482
+Once, it reappeared on the front
+of the panel, and stayed there.
+
+704
+00:44:27,582 --> 00:44:32,542
+Once, it reappeared in front of the panel,
+at its foot, and stayed there.
+
+705
+00:44:32,642 --> 00:44:35,292
+The words went into the picture.
+
+706
+00:44:35,562 --> 00:44:37,412
+The physics did not.
+
+707
+00:44:37,710 --> 00:44:39,765
+Then we took the panel away.
+
+708
+00:44:39,870 --> 00:44:43,750
+An empty table, nothing in
+the way, the same ball.
+
+709
+00:44:43,790 --> 00:44:45,370
+We ran it twice.
+
+710
+00:44:46,190 --> 00:44:50,370
+Once, the ball slowed down,
+stopped halfway across the table,
+
+711
+00:44:50,410 --> 00:44:52,965
+and rolled back the way it came.
+
+712
+00:44:53,430 --> 00:44:56,555
+Then forward again.
+Nothing had touched it.
+
+713
+00:44:56,870 --> 00:44:59,790
+The other time, it rolled to
+the very end of the table.
+
+714
+00:44:59,830 --> 00:45:02,965
+And stopped there. It did not fall.
+
+715
+00:45:03,390 --> 00:45:04,570
+Like the glass.
+
+716
+00:45:05,390 --> 00:45:09,565
+In all these videos,
+we never once saw anything fall.
+
+717
+00:45:10,383 --> 00:45:13,463
+And this is not an impression
+from watching a few clips.
+
+718
+00:45:13,523 --> 00:45:16,398
+There are published
+tests for exactly this.
+
+719
+00:45:16,903 --> 00:45:21,348
+Short scenes, in pairs.
+One possible, one impossible.
+
+720
+00:45:21,443 --> 00:45:24,773
+Is the model more surprised
+by the impossible one?
+
+721
+00:45:25,883 --> 00:45:30,343
+On the first of these tests, a model of
+our family scored ninety-eight percent.
+
+722
+00:45:30,383 --> 00:45:36,888
+In the same study, a pixel predictor and
+two large chat models stayed near chance.
+
+723
+00:45:37,883 --> 00:45:39,843
+So the test was made harder.
+
+724
+00:45:39,883 --> 00:45:43,123
+On the new version, people
+score ninety-six percent.
+
+725
+00:45:43,163 --> 00:45:48,796
+The best world models tested,
+from both schools, stayed under sixty.
+
+726
+00:45:48,870 --> 00:45:51,518
+Fifty is a coin toss.
+
+727
+00:45:52,072 --> 00:45:55,227
+The abstraction school does
+not get to be smug here.
+
+728
+00:45:55,312 --> 00:46:00,417
+Our own model, probed in the second act,
+had the shape of a room with a wall in it.
+
+729
+00:46:00,472 --> 00:46:03,887
+Give it something it has never
+seen and it has no idea.
+
+730
+00:46:04,172 --> 00:46:10,252
+Ask it to plan twelve pixels away and it
+fails sixty-two times out of sixty-five.
+
+731
+00:46:10,292 --> 00:46:13,887
+On the newest examination,
+both schools fail.
+
+732
+00:46:14,072 --> 00:46:18,021
+They fail it differently,
+which is interesting, and they fail it.
+
+733
+00:46:18,720 --> 00:46:23,820
+And then there's a third answer, which is
+that you don't have to build any of this.
+
+734
+00:46:23,860 --> 00:46:27,820
+You take the machine from the first film,
+the one that predicts the next word,
+
+735
+00:46:27,860 --> 00:46:30,420
+you make it bigger, you feed it more,
+
+736
+00:46:30,460 --> 00:46:34,505
+and a model of the world will
+grow inside it, by itself.
+
+737
+00:46:35,371 --> 00:46:37,391
+The argument is not silly.
+
+738
+00:46:37,471 --> 00:46:41,386
+One of the people who built these
+machines put it in one sentence.
+
+739
+00:46:41,651 --> 00:46:45,386
+A token, in that sentence,
+is a piece of a word.
+
+740
+00:46:45,731 --> 00:46:48,246
+"Predicting the next token well means
+
+741
+00:46:48,691 --> 00:46:54,540
+that you understand the underlying reality
+that led to the creation of that token."
+
+742
+00:46:55,384 --> 00:46:58,944
+And there is evidence.
+In two thousand and twenty-three,
+
+743
+00:46:58,984 --> 00:47:02,779
+a team trained a small model of
+this kind on one thing only:
+
+744
+00:47:03,024 --> 00:47:06,294
+lists of moves from a
+board game called Othello.
+
+745
+00:47:06,364 --> 00:47:10,224
+It never saw a board.
+Nobody told it the rules.
+
+746
+00:47:10,364 --> 00:47:13,004
+Then they did what we
+did in the second act.
+
+747
+00:47:13,044 --> 00:47:15,529
+They opened it, and they probed.
+
+748
+00:47:16,104 --> 00:47:19,724
+The board was in there. Square by square.
+
+749
+00:47:19,764 --> 00:47:25,059
+And when they reached in and flipped one
+square, the model changed its next move.
+
+750
+00:47:25,324 --> 00:47:26,434
+So yes.
+
+751
+00:47:26,604 --> 00:47:29,404
+Predicting a sequence can build a world.
+
+752
+00:47:29,924 --> 00:47:30,988
+Sometimes.
+
+753
+00:47:31,821 --> 00:47:35,101
+Here is the other experiment.
+Same kind of model.
+
+754
+00:47:35,181 --> 00:47:40,586
+This one reads routes across Manhattan,
+millions of them, written as directions.
+
+755
+00:47:40,861 --> 00:47:43,466
+Left. Right. Straight on.
+
+756
+00:47:43,921 --> 00:47:46,361
+It becomes an excellent navigator.
+
+757
+00:47:46,521 --> 00:47:50,856
+Ask it for a route, and nearly
+every turn it gives is a real turn.
+
+758
+00:47:51,741 --> 00:47:55,281
+Then the researchers drew the
+map that its answers imply.
+
+759
+00:47:56,421 --> 00:47:58,141
+It is not Manhattan.
+
+760
+00:47:58,421 --> 00:48:00,886
+Streets point in impossible directions.
+
+761
+00:48:01,181 --> 00:48:03,513
+Streets fly over other streets.
+
+762
+00:48:04,796 --> 00:48:06,846
+And then they forced detours.
+
+763
+00:48:07,896 --> 00:48:12,071
+Change one turn in a hundred,
+and three routes in ten fail.
+
+764
+00:48:12,476 --> 00:48:15,671
+One turn in ten, and nine in ten fail.
+
+765
+00:48:15,996 --> 00:48:19,566
+Something that really had the
+map would not lose a single one.
+
+766
+00:48:20,336 --> 00:48:21,531
+Good at the task.
+
+767
+00:48:21,896 --> 00:48:23,456
+Wrong about the world.
+
+768
+00:48:24,296 --> 00:48:27,546
+And you only find out on
+the day the world changes.
+
+769
+00:48:28,138 --> 00:48:31,888
+The sharpest objection comes from
+somebody you have already met.
+
+770
+00:48:32,678 --> 00:48:35,478
+Richard Sutton, the author of Dyna.
+
+771
+00:48:35,518 --> 00:48:39,963
+In two thousand and twenty-five,
+Sutton was asked about language models.
+
+772
+00:48:40,118 --> 00:48:41,158
+The answer:
+
+773
+00:48:41,198 --> 00:48:45,128
+"They have the ability to
+predict what a person would say.
+
+774
+00:48:45,638 --> 00:48:48,864
+They don't have the ability
+to predict what will happen."
+
+775
+00:48:49,708 --> 00:48:54,963
+The other side replies that every gap of
+this kind has shrunk as the models grew.
+
+776
+00:48:55,728 --> 00:48:58,643
+But notice what nobody
+in this quarrel says.
+
+777
+00:48:58,948 --> 00:49:02,968
+Nobody says a machine can do
+without a model of the world.
+
+778
+00:49:03,548 --> 00:49:06,628
+The quarrel is about where it comes from.
+
+779
+00:49:06,668 --> 00:49:09,408
+Whether it grows by itself,
+out of enough words.
+
+780
+00:49:09,448 --> 00:49:13,128
+Or whether it has to be learned
+the way the rat learned it.
+
+781
+00:49:13,168 --> 00:49:15,928
+By moving, and by being wrong.
+
+782
+00:49:16,508 --> 00:49:18,375
+Nobody has settled that one either.
+
+783
+00:49:19,208 --> 00:49:23,058
+So why does anybody still build
+a world model on purpose?
+
+784
+00:49:23,180 --> 00:49:27,030
+Because there are three things
+that only a world model gives you.
+
+785
+00:49:31,170 --> 00:49:35,395
+The first one is training,
+and you've already watched it happen.
+
+786
+00:49:35,550 --> 00:49:37,850
+A robot that learns in
+the world breaks things,
+
+787
+00:49:37,890 --> 00:49:40,845
+and takes a day to do a thousand attempts.
+
+788
+00:49:40,990 --> 00:49:44,930
+A robot that learns in a model of
+the world does a million, overnight,
+
+789
+00:49:44,970 --> 00:49:48,940
+and breaks nothing. Every failure is free.
+
+790
+00:49:52,800 --> 00:49:55,275
+The second one is anticipation.
+
+791
+00:49:55,500 --> 00:49:58,140
+Acting well is mostly
+a matter of having run
+
+792
+00:49:58,180 --> 00:50:00,920
+the next two seconds before they happen.
+
+793
+00:50:00,960 --> 00:50:05,380
+That's what Craik was describing,
+and it's also why your own arm works.
+
+794
+00:50:05,670 --> 00:50:07,705
+And the third one is data.
+
+795
+00:50:07,850 --> 00:50:12,330
+The situations that matter most are
+the ones that almost never happen,
+
+796
+00:50:12,370 --> 00:50:15,025
+like a child running into the road.
+
+797
+00:50:15,304 --> 00:50:18,609
+A model of the world can
+make them happen on demand.
+
+798
+00:50:19,024 --> 00:50:21,664
+Which is also the most
+dangerous of the three,
+
+799
+00:50:21,704 --> 00:50:26,704
+because a rare event you generated
+yourself is only as true as your model.
+
+800
+00:50:27,250 --> 00:50:29,970
+So we have two schools, a third bet,
+
+801
+00:50:30,010 --> 00:50:33,080
+and a lot of things that
+none of them can do yet.
+
+802
+00:50:33,900 --> 00:50:38,820
+But they all have one thing in common,
+and this film hasn't mentioned it yet.
+
+803
+00:50:40,290 --> 00:50:43,160
+Every model in this film was trained.
+
+804
+00:50:43,730 --> 00:50:45,400
+And then it stopped.
+
+805
+00:50:45,910 --> 00:50:49,610
+Each of them was fed a world,
+for minutes or for months,
+
+806
+00:50:49,650 --> 00:50:53,350
+and at some point the training
+ended, the numbers were saved,
+
+807
+00:50:53,390 --> 00:50:56,410
+and the thing was deployed.
+From that moment on,
+
+808
+00:50:56,450 --> 00:51:00,800
+it predicts the world as it was
+on the day its education stopped.
+
+809
+00:51:02,157 --> 00:51:04,617
+The rat in this film never did that.
+
+810
+00:51:04,657 --> 00:51:09,842
+It ran its route, it slept, it ran
+it again, and the map kept moving.
+
+811
+00:51:10,057 --> 00:51:12,302
+Nobody ever saved its weights.
+
+812
+00:51:13,115 --> 00:51:16,155
+And worlds change. A door is bricked up.
+
+813
+00:51:16,195 --> 00:51:19,815
+Another is cut through a wall.
+A room is repainted.
+
+814
+00:51:19,855 --> 00:51:24,941
+The rule that held every single time
+for a year stops holding on a Tuesday.
+
+815
+00:51:26,850 --> 00:51:29,350
+Now, these models are not blind to that.
+
+816
+00:51:29,390 --> 00:51:31,220
+You saw it in the first act.
+
+817
+00:51:31,550 --> 00:51:33,882
+Break a rule of its world
+and the error jumps,
+
+818
+00:51:33,922 --> 00:51:38,450
+three hundred and forty-seven times
+the normal level at the worst,
+
+819
+00:51:38,490 --> 00:51:41,448
+and it does it without
+anybody building an alarm.
+
+820
+00:51:42,351 --> 00:51:44,246
+But watch what happens next.
+
+821
+00:51:45,311 --> 00:51:46,816
+The surprise passes.
+
+822
+00:51:47,011 --> 00:51:50,481
+And the model goes back to
+predicting the world as it was.
+
+823
+00:51:51,191 --> 00:51:53,831
+It flinched. It did not learn.
+
+824
+00:51:53,891 --> 00:51:58,831
+It cannot tell you what changed, or where,
+or whether it will keep changing.
+
+825
+00:51:58,871 --> 00:52:03,501
+And past a certain point, it cannot
+even tell you how wrong things are.
+
+826
+00:52:03,811 --> 00:52:07,941
+Its surprise has a ceiling.
+We measured it in the first act.
+
+827
+00:52:08,066 --> 00:52:11,666
+And remember the agent that
+found the hole in its own dream.
+
+828
+00:52:11,706 --> 00:52:14,246
+A model that is wrong about its world,
+
+829
+00:52:14,286 --> 00:52:17,936
+and a thing living inside
+it with no way of knowing.
+
+830
+00:52:18,626 --> 00:52:21,176
+That is not an exotic failure.
+
+831
+00:52:21,226 --> 00:52:24,986
+That is the normal condition
+of every system in this film,
+
+832
+00:52:25,026 --> 00:52:26,888
+the day after it is deployed.
+
+833
+00:52:27,342 --> 00:52:31,687
+So. Can you understand the world
+just by learning to predict it?
+
+834
+00:52:32,502 --> 00:52:33,502
+Partly.
+
+835
+00:52:33,902 --> 00:52:36,677
+A machine can carry a world in its head.
+
+836
+00:52:36,742 --> 00:52:40,262
+We have watched one build it,
+we have read what it kept,
+
+837
+00:52:40,302 --> 00:52:42,282
+and we have watched it dream.
+
+838
+00:52:42,522 --> 00:52:46,502
+We have also watched it leave a
+glass lying on the edge of a table.
+
+839
+00:52:46,862 --> 00:52:50,344
+And how would it know when that
+world has stopped being true?
+
+840
+00:52:54,491 --> 00:52:56,201
+That is the next film.
